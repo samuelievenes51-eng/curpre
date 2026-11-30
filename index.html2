@@ -374,6 +374,10 @@ footer strong {
     align-items: flex-start;
     width: 100%;
   }
+<a href="quem-fez.html" class="btn-quem-fez">
+    <i class="fa-solid fa-users"></i>
+    Quem criou o Curpre?
+</a>
   .btn-pesquisa {
     width: 100%;
     justify-content: center;

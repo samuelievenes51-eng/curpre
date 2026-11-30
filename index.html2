@@ -374,3 +374,54 @@ footer strong {
     align-items: flex-start;
     width: 100%;
   }
+@media (max-width: 640px) {
+  header {
+    padding: 70px 20px 40px 20px;
+  }
+
+  .back-btn {
+    top: 15px;
+    left: 15px;
+    padding: 8px 14px;
+    font-size: 0.8rem;
+  }
+
+  .header-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .header-content p.subtitle {
+    font-size: 1.1rem;
+  }
+
+  .header-info-box {
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .btn-pesquisa {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+.btn-quem-fez {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 24px;
+  background: transparent;
+  border: 1px solid #bd83ff;
+  color: #bd83ff;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-quem-fez:hover {
+  background: #bd83ff;
+  color: #080914;
+  transform: translateY(-3px);
+}

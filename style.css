@@ -30,6 +30,25 @@ body {
   line-height: 1.7;
   overflow-x: hidden;
 }
+.btn-quem-fez {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 24px;
+    background: transparent;
+    border: 1px solid #bd83ff;
+    color: #bd83ff;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-quem-fez:hover {
+    background: #bd83ff;
+    color: #080914;
+    transform: translateY(-3px);
+}
 
 /* BARRA DE NAVEGAÇÃO */
 .navbar {
